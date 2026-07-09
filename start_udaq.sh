@@ -1,0 +1,3 @@
+#!/bin/bash
+/Applications/STMicroelectronics/STM32Cube/STM32CubeProgrammer/STM32CubeProgrammer.app/Contents/MacOs/bin/STM32_Programmer_CLI -c port=/dev/cu.usbserial-DU0EQPXM br=115200 -w /Users/suhyeonkim/uDAQ_system/uDAQ-ultralite-20230425.bin 0x08000000 --start 0x08000000
+/Applications/STMicroelectronics/STM32Cube/STM32CubeProgrammer/STM32CubeProgrammer.app/Contents/MacOs/bin/STM32_Programmer_CLI -c port=/dev/cu.usbserial-DU0EQPXQ br=115200 -w /Users/suhyeonkim/uDAQ_system/uDAQ-ultralite-20230425.bin 0x08000000 --start 0x08000000
